@@ -3,10 +3,10 @@ defmodule SisHosp.Repo.Migrations.CreateLeito do
 
   def change do
     create table(:leito) do
-      add :numero, :string
-      add :ala, :string
-      add :tipo, :string
-      add :status, :string
+      add :numero, :string, size: 10, null: false
+      add :ala, :string, size: 40, null: false
+      add :tipo, :string, size: 20, null: false
+      add :status, :string, size: 20, null: false
 
       timestamps(type: :utc_datetime)
     end
