@@ -14,7 +14,7 @@ defmodule SisHosp.Pacientes do
     timestamps(type: :utc_datetime)
   end
 
-  @required_fields ~w(nome, dt_nascimento)a
+  @required_fields ~w(nome dt_nascimento)a
   @opt_fields ~w(cpf tipo_sanguineo alergias)a
 
   @spec changeset(any(), any()) :: none()

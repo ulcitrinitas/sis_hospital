@@ -8,7 +8,7 @@ defmodule SisHosp.Internacoes do
     belongs_to :medicos, SisHosp.Medicos
     belongs_to :leitos, SisHosp.Leitos
 
-    has_many :prontuarios, SisHospital.Prontuario
+    has_many :prontuarios, SisHosp.Prontuarios
 
     timestamps(type: :utc_datetime)
   end

@@ -7,8 +7,8 @@ defmodule SisHosp.Prontuarios do
     field :descricao, :string
     field :tipo, :string
 
-    belongs_to :internacao, SisHospital.Internacao
-    belongs_to :medico, SisHospital.Medico
+    belongs_to :internacoes, SisHosp.Internacoes
+    belongs_to :medicos, SisHosp.Medicos
 
     timestamps(type: :utc_datetime)
   end
