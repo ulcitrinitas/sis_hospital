@@ -10,7 +10,7 @@ defmodule SisHosp.Repo.Migrations.CreateMedico do
       timestamps(type: :utc_datetime)
     end
 
-    create unique_index([:medicos, [:crm]])
+    create unique_index(:medico, [:crm])
 
   end
 end
